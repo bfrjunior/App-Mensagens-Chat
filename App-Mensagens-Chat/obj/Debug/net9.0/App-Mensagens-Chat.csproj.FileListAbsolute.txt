@@ -152,7 +152,6 @@ E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\D
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\scopedcss\bundle\App-Mensagens-Chat.styles.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\scopedcss\projectbundle\App-Mensagens-Chat.bundle.scp.css
-E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\ut0128q9jy-{0}-b9sayid5wm-b9sayid5wm.gz
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\o6wqpzppht-{0}-61n19gt1b8-61n19gt1b8.gz
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\pgyasdujdo-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\q4osi7ka25-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -228,3 +227,6 @@ E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\D
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\App-Mensagens-Chat.pdb
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\App-Mensagens-Chat.genruntimeconfig.cache
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\ref\App-Mensagens-Chat.dll
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\ut0128q9jy-{0}-bgjyo6k8qe-bgjyo6k8qe.gz
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\ysp61gf3c5-{0}-rahfkwg3m9-rahfkwg3m9.gz
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\t4b6fc4zz9-{0}-s3zxdq3ux5-s3zxdq3ux5.gz
