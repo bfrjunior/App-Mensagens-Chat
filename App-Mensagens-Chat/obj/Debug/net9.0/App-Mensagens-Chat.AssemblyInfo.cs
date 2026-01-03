@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("App-Mensagens-Chat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+27c41b745c897c851b9bf2e8d0ad0c875444784b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7aad7f29954986930f496f0b895ab1ab636314f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("App-Mensagens-Chat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("App-Mensagens-Chat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,6 +2,7 @@
 
 Aplicação de chat em tempo real desenvolvida com ASP.NET Core e SignalR.
 
+![Demo](wwwroot/img/demo.png)
 ## 🚀 Tecnologias
 
 - **ASP.NET Core MVC** (.NET 9)
