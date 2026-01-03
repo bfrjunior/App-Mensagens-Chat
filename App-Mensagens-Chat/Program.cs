@@ -1,4 +1,5 @@
 using App_Mensagens_Chat.Data;
+using App_Mensagens_Chat.Hubs;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -10,6 +11,7 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
     });
 
+builder.Services.AddSignalR();
 
 var app = builder.Build();
 
@@ -32,6 +34,6 @@ app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Login}/{id?}")
     .WithStaticAssets();
-
+app.MapHub<ChatHub>("/chat");
 
 app.Run();
