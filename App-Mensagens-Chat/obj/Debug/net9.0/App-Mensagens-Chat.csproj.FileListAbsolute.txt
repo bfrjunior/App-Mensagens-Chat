@@ -233,4 +233,4 @@ E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\D
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\bin\Debug\net9.0\Newtonsoft.Json.dll
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\bin\Debug\net9.0\System.Net.WebSockets.WebSocketProtocol.dll
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\0pa4vtpu3v-{0}-hsih3r1zy2-hsih3r1zy2.gz
-E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\lceh84cm91-{0}-p4cojrqo4s-p4cojrqo4s.gz
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\obj\Debug\net9.0\compressed\lceh84cm91-{0}-cbbtn9ty2t-cbbtn9ty2t.gz

@@ -1,7 +1,6 @@
 wwwroot\css\brite.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
-wwwroot\js\Chat\chat.js
 wwwroot\js\Login\login.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -65,8 +64,11 @@ wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\sounds\bip.wav
+wwwroot\js\Chat\chat.js
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\css\brite.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\css\site.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\favicon.ico
+E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\js\Login\login.js
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\js\site.js
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -127,7 +129,5 @@ E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwro
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\lib\jquery\dist\jquery.slim.min.js
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\lib\jquery\dist\jquery.slim.min.map
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\lib\jquery\LICENSE.txt
-E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\css\brite.css
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\sounds\bip.wav
-E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\js\Login\login.js
 E:\Estudos\Programação\projetos C#\App-Mensagens-Chat\App-Mensagens-Chat\wwwroot\js\Chat\chat.js
